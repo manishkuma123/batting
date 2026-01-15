@@ -1,0 +1,129 @@
+// {
+//     "status": true,
+//     "message": "User registration successful",
+//     "user": {
+//         "name": "kumar",
+//         "email": "kumarmanish122@gmail.com",
+//         "phone": 9013382900,
+//         "totalPoints": 100,
+//         "notificationStatus": "on",
+//         "_id": "69550c08a3efdd0bbc4813ba",
+//         "joinedAt": "2025-12-31T11:42:00.734Z",
+//         "lastRewardAt": "2025-12-31T11:42:00.734Z",
+//         "createdAt": "2025-12-31T11:42:00.734Z",
+//         "__v": 0
+//     },
+//     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MGMwOGEzZWZkZDBiYmM0ODEzYmEiLCJpYXQiOjE3NjcxODEzMjAsImV4cCI6MTc2Nzc4NjEyMH0.c4QwzPyUPj_G48AyP-enZGyejVa29tqXLrOFwx0581I"
+// }
+
+
+
+
+// {
+//     "status": true,
+//     "message": "User registration successful",
+//     "user": {
+//         "name": "ravi",
+//         "email": "ravi122@gmail.com",
+//         "phone": 9913382900,
+//         "totalPoints": 100,
+//         "notificationStatus": "on",
+//         "_id": "69550c3fa3efdd0bbc4813be",
+//         "joinedAt": "2025-12-31T11:42:55.984Z",
+//         "lastRewardAt": "2025-12-31T11:42:55.984Z",
+//         "createdAt": "2025-12-31T11:42:55.984Z",
+//         "__v": 0
+//     },
+//     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MGMzZmEzZWZkZDBiYmM0ODEzYmUiLCJpYXQiOjE3NjcxODEzNzYsImV4cCI6MTc2Nzc4NjE3Nn0.F3BBp366UbQFWIhYtdTfEEXVe5ILuSE36taYre1IS1M"
+// }
+
+
+
+
+
+// {
+//     "status": true,
+//     "message": "User registration successful",
+//     "user": {
+//         "name": "krishna",
+//         "email": "krishna122@gmail.com",
+//         "phone": 9413382900,
+//         "totalPoints": 100,
+//         "notificationStatus": "on",
+//         "_id": "69550c64a3efdd0bbc4813c2",
+//         "joinedAt": "2025-12-31T11:43:32.474Z",
+//         "lastRewardAt": "2025-12-31T11:43:32.474Z",
+//         "createdAt": "2025-12-31T11:43:32.475Z",
+//         "__v": 0
+//     },
+//     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MGM2NGEzZWZkZDBiYmM0ODEzYzIiLCJpYXQiOjE3NjcxODE0MTIsImV4cCI6MTc2Nzc4NjIxMn0.HjtkADbQf_ujUIG099w_uPBnDjUhwmWcTyi2bG9FPoM"
+// }
+
+
+
+// {
+//     "status": true,
+//     "message": "User login successful",
+//     "user": {
+//         "_id": "69550c08a3efdd0bbc4813ba",
+//         "name": "kumar",
+//         "email": "kumarmanish122@gmail.com",
+//         "phone": 9013382900,
+//         "totalPoints": 1200,
+//         "notificationStatus": "on",
+//         "joinedAt": "2025-12-31T11:42:00.734Z",
+//         "lastRewardAt": "2025-12-31T11:42:00.734Z",
+//         "createdAt": "2025-12-31T11:42:00.734Z",
+//         "__v": 0
+//     },
+//     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MGMwOGEzZWZkZDBiYmM0ODEzYmEiLCJpYXQiOjE3NjczNDkxNTYsImV4cCI6MTc2Nzk1Mzk1Nn0.LUOY2JEY-IwkyDK3VCN5ltMTsO0eMCWdyXR4kYSn9rU"
+// }
+
+
+
+
+
+
+
+
+
+
+{
+    "status": true,
+    "message": "User login successful",
+    "user": {
+        "_id": "69550c08a3efdd0bbc4813ba",
+        "name": "kumar",
+        "email": "kumarmanish122@gmail.com",
+        "phone": 9013382900,
+        "totalPoints": 1200,
+        "notificationStatus": "on",
+        "joinedAt": "2025-12-31T11:42:00.734Z",
+        "lastRewardAt": "2025-12-31T11:42:00.734Z",
+        "createdAt": "2025-12-31T11:42:00.734Z",
+        "__v": 0
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU1MGMwOGEzZWZkZDBiYmM0ODEzYmEiLCJpYXQiOjE3NjczNDkxNTYsImV4cCI6MTc2Nzk1Mzk1Nn0.LUOY2JEY-IwkyDK3VCN5ltMTsO0eMCWdyXR4kYSn9rU"
+}
+
+
+
+
+
+{
+    "status": true,
+    "message": "User registration successful",
+    "user": {
+        "name": "ankush",
+        "email": "krishna125@gmail.com",
+        "phone": 9413382905,
+        "totalPoints": 100,
+        "notificationStatus": "on",
+        "_id": "69579d056c71688d9d705db1",
+        "joinedAt": "2026-01-02T10:25:09.665Z",
+        "lastRewardAt": "2026-01-02T10:25:09.665Z",
+        "createdAt": "2026-01-02T10:25:09.665Z",
+        "__v": 0
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTU3OWQwNTZjNzE2ODhkOWQ3MDVkYjEiLCJpYXQiOjE3NjczNDk1MDksImV4cCI6MTc2Nzk1NDMwOX0.-gdEPD7pE3dCAICNAm2mOK8ioU5LDhBHGtW00Ar5nF4"
+}
